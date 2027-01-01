@@ -213,9 +213,9 @@ const LIVROS = [
     descricao:
       "Este E-book é relacionado as principais áreas de Desenvolvimento pessoal como Mentalidade Espiritualidade, Desenvolvimento Físico e Financeiro. O caminho para iniciar uma transformação sendo aplicado cada passo sugerido no E-book o foco e a disciplina de fazer um pouco a cada dia o resultado acontecera.",
     imagem: "./Desenvolver-se.jpg",
-    linkAfiliado: "https://go.hotmart.com/E107983501F",
+    linkAfiliado: "https://go.hotmart.com/J109336159C",
     precoOriginal: 35.80,
-    precoAtual: 29.00,
+    precoAtual: 29.90,
     avaliacao: 5,
     quantidadeAvaliacoes: 1290,
     destaque: false,
