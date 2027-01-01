@@ -98,9 +98,9 @@ const LIVROS = [
     categoria: "Empreendedorismo",
     descricao: "Este livro de empreendedorismo é um guia inspirador para quem deseja transformar ideias em oportunidades e construir um negócio de sucesso. Ao longo de suas páginas, o leitor encontrará conhecimentos, estratégias e reflexões sobre planejamento, inovação, liderança, gestão financeira e desenvolvimento pessoal.",
     imagem: "./Empreendedorismo o caminho do sucesso.jpg",
-    linkAfiliado: "https://go.hotmart.com/C107981953E",
+    linkAfiliado: "https://go.hotmart.com/X109336328U",
     precoOriginal: 22.00,
-    precoAtual: 19.00,
+    precoAtual: 39.90,
     avaliacao: 5,
     quantidadeAvaliacoes: 589,
     destaque: true,
@@ -121,9 +121,9 @@ const LIVROS = [
     descricao:
       "Como se tornar mais produtivo e ter mais tempo para as coisas que realmente importam pra você. Chega de procrastinar a vida felicidade, esse livro vai te ensinar como se tornar mais produtivo e ter mais tempo pra você e sua família.",
     imagem: "./A arte da produtividade.jpg",
-    linkAfiliado: "https://go.hotmart.com/K107982123S",
+    linkAfiliado: "https://go.hotmart.com/R109336342V",
     precoOriginal: 45,
-    precoAtual: 39.90,
+    precoAtual: 34.90,
     avaliacao: 4,
     quantidadeAvaliacoes: 800,
     destaque: false,
@@ -144,9 +144,9 @@ const LIVROS = [
     descricao:
       " 10 Receitas Incríveis na Air Fryer — Mais Sabor e Praticidade no Seu Dia a Dia! Transforme sua rotina na cozinha com o e-book 10 Receitas Incríveis na Air Fryer! Descubra como preparar receitas deliciosas, práticas e fáceis de fazer, mesmo que você não tenha muita experiência na cozinha. Com este guia digital, você terá novas ideias para variar suas refeições e preparar pratos saborosos sem complicação.",
     imagem: "./10 receitas incríveis na Air Fryer.jpg",
-    linkAfiliado: "https://go.hotmart.com/O107889300C",
+    linkAfiliado: "https://go.hotmart.com/Q109336355N",
     precoOriginal: 15,
-    precoAtual: 12,
+    precoAtual: 34.90,
     avaliacao: 4,
     quantidadeAvaliacoes: 1600,
     destaque: false,
@@ -561,6 +561,138 @@ const LIVROS = [
     ],
     demonstracao: true
   },
+  {
+    id: 23,
+    titulo: "Dinheiro Sob Controle",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Finanças e investimentos",
+    descricao: "Um guia prático para organizar suas finanças, controlar gastos e construir uma relação mais saudável e consciente com o dinheiro.",
+    imagem: "./Dinheiro Sob Controle.jpg",
+    linkAfiliado: "https://go.hotmart.com/D109336303D",
+    precoOriginal: null,
+    precoAtual: 39.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Finanças", "Orçamento", "Investimentos"],
+    beneficios: [
+      "Aprenda a organizar receitas e despesas.",
+      "Descubra como planejar melhor o uso do seu dinheiro."
+    ],
+    demonstracao: false
+  },
+  {
+    id: 24,
+    titulo: "Marketing Digital na Prática",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Marketing digital",
+    descricao: "Estratégias práticas de marketing digital para divulgar produtos e serviços, atrair clientes e fortalecer sua presença online.",
+    imagem: "./Marketing Digital na Prática.jpg",
+    linkAfiliado: "https://go.hotmart.com/E109336316B",
+    precoOriginal: null,
+    precoAtual: 34.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Marketing", "Vendas", "Redes sociais"],
+    beneficios: [
+      "Conheça estratégias aplicáveis no dia a dia.",
+      "Aprenda a divulgar seu trabalho na internet."
+    ],
+    demonstracao: false
+  },
+  {
+    id: 25,
+    titulo: "Aprender a Aprender",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Educação",
+    descricao: "Técnicas e hábitos para estudar melhor, memorizar com mais facilidade e desenvolver o aprendizado contínuo.",
+    imagem: "./Aprender a Aprender.jpg",
+    linkAfiliado: "https://go.hotmart.com/Y109336369U",
+    precoOriginal: null,
+    precoAtual: 34.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Estudos", "Memória", "Aprendizado"],
+    beneficios: [
+      "Melhore sua forma de estudar e reter conteúdo.",
+      "Crie hábitos de aprendizado mais eficientes."
+    ],
+    demonstracao: false
+  },
+  {
+    id: 26,
+    titulo: "Contos da Alma Brasileira",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Literatura",
+    descricao: "Contos que celebram a cultura, as emoções e a identidade do povo brasileiro em histórias envolventes.",
+    imagem: "./Contos da Alma Brasileira.jpg",
+    linkAfiliado: "https://go.hotmart.com/P109336377N",
+    precoOriginal: null,
+    precoAtual: 24.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Contos", "Cultura brasileira", "Ficção"],
+    beneficios: [
+      "Histórias curtas para ler e refletir.",
+      "Uma homenagem à alma e à cultura do Brasil."
+    ],
+    demonstracao: false
+  },
+  {
+    id: 27,
+    titulo: "Arquétipos",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Espiritualidade",
+    descricao: "Uma introdução aos arquétipos e ao que eles revelam sobre personalidade, comportamento e autoconhecimento.",
+    imagem: "./Arquétipos.jpg",
+    linkAfiliado: "https://go.hotmart.com/C109336395R",
+    precoOriginal: null,
+    precoAtual: 29.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Arquétipos", "Autoconhecimento", "Espiritualidade"],
+    beneficios: [
+      "Entenda os principais arquétipos.",
+      "Use esse conhecimento para se conhecer melhor."
+    ],
+    demonstracao: false
+  },
+  {
+    id: 28,
+    titulo: "Inteligência Artificial para Todos",
+    autor: "Lucas Maicon dos Santos Ribas",
+    categoria: "Tecnologia",
+    descricao: "Uma introdução acessível à inteligência artificial, seus usos no cotidiano e como aproveitar essa tecnologia.",
+    imagem: "./Inteligência Artificial para Todos.jpg",
+    linkAfiliado: "https://go.hotmart.com/T109336411D",
+    precoOriginal: null,
+    precoAtual: 29.90,
+    avaliacao: null,
+    quantidadeAvaliacoes: 0,
+    destaque: false,
+    maisVendido: false,
+    novidade: true,
+    tags: ["Inteligência artificial", "Tecnologia", "Inovação"],
+    beneficios: [
+      "Entenda a inteligência artificial sem complicação.",
+      "Descubra aplicações práticas para o dia a dia."
+    ],
+    demonstracao: false
+  }
 ];
 
 /*
